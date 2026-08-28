@@ -35,8 +35,8 @@ export interface WalkthroughSectionProps {
     onShowAll?: () => void;
 }
 
-/** How many walkthroughs are listed on the welcome page. */
-export const WALKTHROUGH_LIST_LIMIT = 2;
+/** How many walkthroughs are listed on the welcome page; the rest stay behind `More...`. */
+export const WALKTHROUGH_LIST_LIMIT = 5;
 
 /**
  * Renders the list of contributed walkthroughs, or the currently selected walkthrough.

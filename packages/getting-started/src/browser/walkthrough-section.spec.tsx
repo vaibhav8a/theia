@@ -400,7 +400,9 @@ describe('WalkthroughSection', () => {
         }, 50);
     });
     it('should list at most WALKTHROUGH_LIST_LIMIT walkthroughs and delegate More... to the picker', done => {
-        const walkthroughs = [1, 2, 3, 4, 5].map(i => createMockWalkthrough({ id: `wt${i}`, title: `WT ${i}` }));
+        // One more than fits, so that the assertions hold whatever the limit is.
+        const walkthroughs = Array.from({ length: WALKTHROUGH_LIST_LIMIT + 1 },
+            (_, i) => createMockWalkthrough({ id: `wt${i}`, title: `WT ${i}` }));
         const mockService = createMockWalkthroughService(walkthroughs);
         let showAllCalled = false;
 
