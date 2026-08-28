@@ -8,7 +8,8 @@
 
 <a name="breaking_changes_1.76.0">[Breaking Changes:](#breaking_changes_1.76.0)</a>
 
-- [getting-started] `Walkthrough.pluginId` is now optional, since a walkthrough contributed by a Theia extension has no contributing plugin. `WalkthroughService.syncWalkthroughsFromPlugins()` became `syncWalkthroughs()`, `registerWalkthrough(contribution)` became `registerWalkthrough(id, definition, pluginId?, pluginIcon?)`
+- [ai-ide] `IdeChatWelcomeMessageProvider` no longer renders the default-agent picker (`renderAgentSelectionScreen`) or the tool-confirmation explainer (`renderToolConfirmationAlert`), and no longer blocks the chat on a missing default chat agent; that content moved to the getting started walkthrough. `@theia/ai-ide` now depends on `@theia/getting-started`
+- [getting-started] `Walkthrough.pluginId` is now optional, since a walkthrough contributed by a Theia extension has no contributing plugin. `WalkthroughService.syncWalkthroughsFromPlugins()` became `syncWalkthroughs()`, `registerWalkthrough(contribution)` became `registerWalkthrough(id, definition, pluginId?, pluginIcon?)`. The hard-coded AI banner and news sections were removed from `GettingStartedWidget` (`renderAIBanner`, `renderNews`); the AI packages contribute a walkthrough instead
 
 ## 1.75.0 - 8/27/2026
 

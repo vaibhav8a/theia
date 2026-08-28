@@ -869,7 +869,7 @@ button.agent-chip:focus-visible {
   padding-top: calc(var(--theia-ui-padding) * 8);
 }
 
-/* Compact greeting used when the home view also shows recent sessions */
+/* Compact greeting of a working chat: the onboarding itself lives in the getting started walkthrough */
 .theia-WelcomeMessage-Compact {
   padding-top: calc(var(--theia-ui-padding) * 2);
 }
